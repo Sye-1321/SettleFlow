@@ -1,4 +1,56 @@
 {
   "schemaVersion": 1,
-  "exceptions": []
+  "exceptions": [
+    {
+      "tool": "trivy",
+      "findingId": "CVE-2026-146838",
+      "affectedArtifact": "api:libc6",
+      "severity": "high",
+      "owner": "sye",
+      "approvedBy": "sye",
+      "approvedAt": "2026-12-22T00:00:00.000Z",
+      "expiresAt": "2027-01-21T00:00:00.000Z",
+      "rationale": "Debian has not published a fixed libc6 for trixie; the pinned distroless base-nossl-debian13 digest is already the latest available image.",
+      "compensatingControls": [
+        "Distroless runtime image with no shell or package manager",
+        "Containers run as non-root UID 10001:10001",
+        "Demo compose drops all capabilities, uses read-only root filesystems, and sets no-new-privileges",
+        "Pinned base digest is refreshed as soon as Debian publishes a fixed libc6"
+      ]
+    },
+    {
+      "tool": "trivy",
+      "findingId": "CVE-2026-146838",
+      "affectedArtifact": "worker:libc6",
+      "severity": "high",
+      "owner": "sye",
+      "approvedBy": "sye",
+      "approvedAt": "2026-12-22T00:00:00.000Z",
+      "expiresAt": "2027-01-21T00:00:00.000Z",
+      "rationale": "Debian has not published a fixed libc6 for trixie; the pinned distroless base-nossl-debian13 digest is already the latest available image.",
+      "compensatingControls": [
+        "Distroless runtime image with no shell or package manager",
+        "Containers run as non-root UID 10001:10001",
+        "Demo compose drops all capabilities, uses read-only root filesystems, and sets no-new-privileges",
+        "Pinned base digest is refreshed as soon as Debian publishes a fixed libc6"
+      ]
+    },
+    {
+      "tool": "trivy",
+      "findingId": "CVE-2026-146838",
+      "affectedArtifact": "migrator:libc6",
+      "severity": "high",
+      "owner": "sye",
+      "approvedBy": "sye",
+      "approvedAt": "2026-12-22T00:00:00.000Z",
+      "expiresAt": "2027-01-21T00:00:00.000Z",
+      "rationale": "Debian has not published a fixed libc6 for trixie; the pinned distroless base-nossl-debian13 digest is already the latest available image.",
+      "compensatingControls": [
+        "Distroless runtime image with no shell or package manager",
+        "Containers run as non-root UID 10001:10001",
+        "Demo compose drops all capabilities, uses read-only root filesystems, and sets no-new-privileges",
+        "Pinned base digest is refreshed as soon as Debian publishes a fixed libc6"
+      ]
+    }
+  ]
 }

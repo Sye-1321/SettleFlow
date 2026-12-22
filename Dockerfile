@@ -2,7 +2,7 @@
 
 ARG NODE_BUILD_IMAGE=node:24.18.0-trixie@sha256:eb2c73a27cf714b4b6b030f88ab72e62192c38b7d313ea3456695b8ae03c5f3c
 ARG NODE_IMAGE=node:24.18.0-trixie-slim@sha256:ae91dcc111a68c9d2d81ff2a17bda61be126426176fde6fe7d08ab13b7f50573
-ARG NODE_RUNTIME_IMAGE=gcr.io/distroless/base-nossl-debian13@sha256:86554c46a420d507ff2d678fd261ab8691fba4875a20302f38a49e684b42a33f
+ARG NODE_RUNTIME_IMAGE=gcr.io/distroless/base-nossl-debian13@sha256:aab9cf53da97798026be648b5437aedac7ea65ef03cdc43b2a5f362e07f4f603
 
 FROM ${NODE_BUILD_IMAGE} AS openssl-runtime-build
 ARG OPENSSL_VERSION=3.5.7
